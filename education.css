@@ -1,0 +1,138 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1f1f1f, #3a3f2d);
+    color: #f2f2f2;
+}
+
+/* HEADER */
+.page-header {
+    text-align: center;
+    padding: 50px 20px 25px;
+}
+
+.page-header h1 {
+    font-size: 40px;
+    background: linear-gradient(90deg, #7aa2ff, #b983ff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.underline {
+    width: 60px;
+    height: 4px;
+    background: #b983ff;
+    margin: 10px auto 12px;
+    border-radius: 4px;
+}
+
+.back-link {
+    font-size: 14px;
+    color: #d6c28a;
+    text-decoration: none;
+}
+
+.back-link:hover {
+    text-decoration: underline;
+}
+
+/* =========================
+   TABS
+   ========================= */
+.edu-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    margin: 20px 0 40px;
+    flex-wrap: wrap;
+}
+
+.edu-tabs span,
+.edu-tabs a {
+    font-size: 14px;
+    padding: 8px 18px;
+    border-radius: 10px;
+    border: 2px solid #4f8cff;
+    color: #7aa2ff;
+    cursor: pointer;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.edu-tabs span:hover,
+.edu-tabs a:hover {
+    background: rgba(79, 140, 255, 0.15);
+}
+
+/* ACTIVE TAB */
+.edu-tabs .active {
+    background: #4f8cff;
+    color: #ffffff;
+    border-color: #4f8cff;
+}
+
+/* SECTION */
+.education-section {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+/* CARD */
+.edu-card {
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 16px;
+    padding: 26px;
+    margin-bottom: 28px;
+}
+
+/* CARD HEADER */
+.edu-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 14px;
+}
+
+.edu-header h2 {
+    font-size: 22px;
+    margin-bottom: 6px;
+}
+
+.location {
+    font-size: 14px;
+    color: #d6c28a;
+}
+
+.date {
+    font-size: 13px;
+    background: rgba(255,255,255,0.15);
+    padding: 6px 14px;
+    border-radius: 20px;
+}
+
+/* DETAILS */
+.degree {
+    font-size: 16px;
+    margin-bottom: 8px;
+    color: #e0e0e0;
+}
+
+.score {
+    font-size: 15px;
+    color: #cfcfcf;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .edu-header {
+        flex-direction: column;
+        gap: 10px;
+    }
+}

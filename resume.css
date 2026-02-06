@@ -1,0 +1,202 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* ================= BASE ================= */
+body {
+    min-height: 100vh;
+    background: #020617;
+    color: #e5e7eb;
+}
+
+/* ================= HEADER ================= */
+.resume-header {
+    position: relative;
+    text-align: center;
+    padding: 60px 20px 20px;
+}
+
+.resume-header h1 {
+    font-size: 40px;
+    background: linear-gradient(90deg, #3b82f6, #6366f1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.underline {
+    width: 60px;
+    height: 4px;
+    background: linear-gradient(90deg, #3b82f6, #6366f1);
+    margin: 12px auto 18px;
+    border-radius: 4px;
+}
+
+/* ================= GO BACK BUTTON ================= */
+.go-back {
+    position: absolute;
+    top: 20px;
+    left: 30px;
+}
+
+.go-back a {
+    padding: 8px 18px;
+    font-size: 14px;
+    border-radius: 10px;
+    border: 2px solid #3b82f6;
+    color: #93c5fd;
+    text-decoration: none;
+    background: rgba(255,255,255,0.03);
+    transition: all 0.3s ease;
+}
+
+.go-back a:hover {
+    background: rgba(59,130,246,0.18);
+    color: #ffffff;
+}
+
+/* ================= CONTACT BAR ================= */
+.contact-bar {
+    display: flex;
+    justify-content: center;
+    gap: 18px;
+    flex-wrap: wrap;
+    font-size: 14px;
+    color: #93c5fd;
+}
+
+/* ================= RESUME TABS ================= */
+.resume-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin: 32px 0;
+    flex-wrap: wrap;
+}
+
+.resume-tabs span,
+.resume-tabs a {
+    padding: 8px 18px;
+    font-size: 14px;
+    border-radius: 12px;
+    border: 2px solid #3b82f6;
+    color: #93c5fd;
+    text-decoration: none;
+    cursor: pointer;
+    background: rgba(255,255,255,0.03);
+    transition: all 0.3s ease;
+}
+
+.resume-tabs span:hover,
+.resume-tabs a:hover {
+    background: rgba(59,130,246,0.18);
+    transform: translateY(-1px);
+}
+
+/* ACTIVE TAB */
+.resume-tabs .active {
+    background: linear-gradient(90deg, #3b82f6, #6366f1);
+    color: #020617;
+    border-color: transparent;
+}
+
+/* ================= SECTION ================= */
+.resume-section {
+    max-width: 1000px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+/* ================= CARD ================= */
+.resume-card {
+    background: rgba(255,255,255,0.06);
+    backdrop-filter: blur(14px);
+    border-radius: 18px;
+    padding: 28px;
+    margin-bottom: 26px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.55);
+}
+
+/* ================= CARD HEADER ================= */
+.card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 16px;
+}
+
+.tag {
+    font-size: 12px;
+    font-weight: 600;
+    color: #60a5fa;
+}
+
+.resume-card h2 {
+    font-size: 20px;
+    margin: 6px 0;
+}
+
+.org {
+    font-size: 14px;
+    color: #93c5fd;
+}
+
+.date {
+    font-size: 13px;
+    padding: 6px 14px;
+    border-radius: 20px;
+    background: rgba(59,130,246,0.15);
+    color: #c7d2fe;
+}
+
+/* ================= LIST ================= */
+.resume-card ul {
+    margin-left: 18px;
+}
+
+.resume-card li {
+    font-size: 14px;
+    line-height: 1.7;
+    margin-bottom: 10px;
+    color: #d1d5db;
+}
+
+/* ================= DOWNLOAD ================= */
+.download-section {
+    text-align: center;
+    margin: 40px 0 60px;
+}
+
+.download-btn {
+    padding: 14px 36px;
+    border-radius: 30px;
+    background: linear-gradient(90deg, #3b82f6, #6366f1);
+    color: #020617;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.download-btn:hover {
+    opacity: 0.9;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+
+    .card-header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .go-back {
+        top: 15px;
+        left: 15px;
+    }
+
+    .resume-tabs {
+        gap: 12px;
+    }
+}

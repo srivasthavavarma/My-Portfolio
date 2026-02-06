@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Skills | Srivasthava Varma</title>
+    <link rel="stylesheet" href="skills1.css">
+</head>
+
+<body>
+
+<!-- GO BACK -->
+<div class="go-back">
+    <a href="resume.html">← Go Back</a>
+</div>
+
+<!-- HEADER -->
+<header class="skills-header">
+    <h1>Technical Arsenal</h1>
+    <span class="underline"></span>
+    <p class="subtitle">
+        A showcase of technologies I've mastered on my journey as a developer.
+    </p>
+</header>
+
+<!-- FILTER TABS -->
+<nav class="skills-tabs">
+    <button class="active" data-filter="all">All Skills</button>
+    <button data-filter="programming">Programming Languages</button>
+    <button data-filter="frontend">Frontend</button>
+    <button data-filter="backend">Backend</button>
+    <button data-filter="databases">Databases</button>
+    <button data-filter="tools">Tools</button>
+</nav>
+
+<!-- SKILLS GRID -->
+<section class="skills-grid">
+
+    <!-- Programming Languages -->
+    <div class="skill-card programming">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg">
+        <span>Python</span>
+    </div>
+
+    <div class="skill-card programming">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg">
+        <span>Java</span>
+    </div>
+
+    <div class="skill-card programming">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/C_Programming_Language.svg/500px-C_Programming_Language.svg.png">
+        <span>C</span>
+    </div>
+
+    <div class="skill-card programming">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg">
+        <span>C++</span>
+    </div>
+
+    <div class="skill-card programming">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg">
+        <span>JavaScript</span>
+    </div>
+
+    <!-- Frontend -->
+    <div class="skill-card frontend">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg">
+        <span>HTML5</span>
+    </div>
+
+    <div class="skill-card frontend">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg">
+        <span>CSS3</span>
+    </div>
+
+    <div class="skill-card frontend">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg">
+        <span>React.js</span>
+    </div>
+
+    <div class="skill-card frontend">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg">
+        <span>Flutter</span>
+    </div>
+
+    <!-- Backend -->
+    <div class="skill-card backend">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg">
+        <span>Node.js</span>
+    </div>
+
+    <div class="skill-card backend">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/express/express-original.svg">
+        <span>Express.js</span>
+    </div>
+
+    <!-- Databases -->
+    <div class="skill-card databases">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg">
+        <span>MySQL</span>
+    </div>
+
+    <div class="skill-card databases">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg">
+        <span>MongoDB</span>
+    </div>
+
+    <!-- Tools -->
+    <div class="skill-card tools">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg">
+        <span>VS Code</span>
+    </div>
+
+    <div class="skill-card tools">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/androidstudio/androidstudio-original.svg">
+        <span>Android Studio</span>
+    </div>
+
+</section>
+
+<!-- SCRIPT -->
+<script>
+const buttons = document.querySelectorAll(".skills-tabs button");
+const cards = document.querySelectorAll(".skill-card");
+
+buttons.forEach(btn => {
+    btn.addEventListener("click", () => {
+        buttons.forEach(b => b.classList.remove("active"));
+        btn.classList.add("active");
+
+        const filter = btn.dataset.filter;
+
+        cards.forEach(card => {
+            if (filter === "all" || card.classList.contains(filter)) {
+                card.style.display = "flex";
+            } else {
+                card.style.display = "none";
+            }
+        });
+    });
+});
+</script>
+
+</body>
+</html>

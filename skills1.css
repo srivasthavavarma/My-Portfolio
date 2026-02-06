@@ -1,0 +1,152 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+}
+
+/* ================= BASE ================= */
+body {
+    min-height: 100vh;
+    background: #020617;
+    color: #e5e7eb;
+}
+
+/* ================= GO BACK ================= */
+.go-back {
+    position: absolute;
+    top: 20px;
+    left: 30px;
+}
+
+.go-back a {
+    padding: 8px 18px;
+    font-size: 14px;
+    border-radius: 10px;
+    border: 2px solid #3b82f6;
+    color: #93c5fd;
+    text-decoration: none;
+    background: rgba(255,255,255,0.03);
+    transition: all 0.3s ease;
+}
+
+.go-back a:hover {
+    background: rgba(59,130,246,0.18);
+    color: #ffffff;
+}
+
+/* ================= HEADER ================= */
+.skills-header {
+    text-align: center;
+    padding: 90px 20px 40px;
+}
+
+.skills-header h1 {
+    font-size: 38px;
+    background: linear-gradient(90deg, #3b82f6, #6366f1);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.underline {
+    width: 70px;
+    height: 4px;
+    background: linear-gradient(90deg, #3b82f6, #6366f1);
+    margin: 12px auto 16px;
+    border-radius: 4px;
+}
+
+.subtitle {
+    font-size: 15px;
+    color: #c7d2fe;
+    max-width: 620px;
+    margin: auto;
+}
+
+/* ================= TABS ================= */
+.skills-tabs {
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    flex-wrap: wrap;
+    margin-bottom: 40px;
+}
+
+.skills-tabs button {
+    padding: 9px 20px;
+    border-radius: 20px;
+    border: 2px solid #3b82f6;
+    background: rgba(255,255,255,0.04);
+    color: #93c5fd;
+    cursor: pointer;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.skills-tabs button:hover {
+    background: rgba(59,130,246,0.18);
+    transform: translateY(-1px);
+}
+
+/* ACTIVE TAB */
+.skills-tabs button.active {
+    background: linear-gradient(90deg, #3b82f6, #6366f1);
+    color: #020617;
+    border-color: transparent;
+}
+
+/* ================= GRID ================= */
+.skills-grid {
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 30px 60px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 26px;
+}
+
+/* ================= SKILL CARD ================= */
+.skill-card {
+    background: rgba(255,255,255,0.06);
+    backdrop-filter: blur(14px);
+    border-radius: 18px;
+    padding: 26px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    box-shadow: 0 18px 45px rgba(0,0,0,0.55);
+    transition: all 0.35s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 25px 60px rgba(0,0,0,0.7);
+}
+
+/* ================= LOGO ================= */
+.skill-card img {
+    width: 50px;
+    height: 50px;
+    object-fit: contain;
+}
+
+/* ================= TEXT ================= */
+.skill-card span {
+    font-size: 15px;
+    font-weight: 600;
+    color: #e5e7eb;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 600px) {
+
+    .skills-header h1 {
+        font-size: 30px;
+    }
+
+    .go-back {
+        top: 15px;
+        left: 15px;
+    }
+}
